@@ -50,7 +50,7 @@ MENU = {
         ('Fish & Chips', 22.5, 'Crispy battered white fish with golden fries and garlic sauce.', False),
         ('Veggie Burger', 17, 'Plant-based vegetable patty with tomatoes and cucumber, served with fries.', True),
     ],
-    'Dinner (from 16:30)': [
+    'Dinner (from 16:00)': [
         ('Vegetable Bitterballen', 10.5, 'Crunchy Dutch bitterballen with a creamy vegetable filling.', True),
         ('Chicken Sate', 21.5, 'Seasoned chicken skewers with peanut sauce and golden fries.', False),
         ('Hutspot with Rookworst', 20.5, 'Traditional Dutch mash of potatoes, carrots and onions with smoked rookworst sausage.', False),
@@ -434,7 +434,7 @@ def build():
     langs_md += '\n' + '\n'.join(f'- [{strip_tags(LP.P["en"][tp]["link"])}]({BASE + landing_paths(tp)["en"]}): {LP.P["en"][tp]["desc"]}' for tp in LP.TOPICS)
     open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8').write(f'''# Café1981
 
-> Café-brasserie in Amsterdam at Korte Leidsedwarsstraat 203, on a quiet street between Leidseplein (2 min walk) and the Rijksmuseum (5 min walk). Open every day 08:00–21:00: breakfast and lunch from 08:00 (Eggs Royale, Eggs Benedict, omelettes, pancakes), cocktails and dinner from 16:30 (international, Dutch and Indian dishes). Terrace out front. Walk-ins welcome. Rated 4.7 out of 5 from 355 Google reviews (October 2026).
+> Café-brasserie in Amsterdam at Korte Leidsedwarsstraat 203, on a quiet street between Leidseplein (2 min walk) and the Rijksmuseum (5 min walk). Open every day 08:00–21:00: breakfast and lunch from 08:00 (Eggs Royale, Eggs Benedict, omelettes, pancakes), cocktails and dinner from 16:00 (international, Dutch and Indian dishes). Terrace out front. Walk-ins welcome. Rated 4.7 out of 5 from 355 Google reviews (October 2026).
 
 ## Key facts
 
@@ -442,7 +442,7 @@ def build():
 - Address: Korte Leidsedwarsstraat 203, 1017 RB Amsterdam, Netherlands
 - Coordinates: 52.3623932, 4.8862299
 - Opening hours: Monday to Sunday, 08:00–21:00
-- Breakfast and lunch: from 08:00. Evening menu, dinner and cocktails: from 16:30
+- Breakfast and lunch: from 08:00. Evening menu, dinner and cocktails: from 16:00
 - Reservations: not needed for fewer than 6 guests (walk in, subject to availability). Groups of 6 to 10 book by email at Reservations@cafe1981.nl at least 12 hours ahead; minimum spend €25 per person, table reserved for 90 minutes, a fixed menu may apply on some days, subject to availability
 - Getting there: tram 1, 2, 5, 7 or 19 to Leidseplein. Walking: Leidseplein 2 min, Rijksmuseum 5 min, Vondelpark 8 min
 - Price range: €€ (breakfast dishes €13.50–€17.50, dinner mains €20.50–€25.50)

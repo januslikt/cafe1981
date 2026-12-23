@@ -1,6 +1,6 @@
 # Café1981
 
-> Café-brasserie in Amsterdam at Korte Leidsedwarsstraat 203, on a quiet street between Leidseplein (2 min walk) and the Rijksmuseum (5 min walk). Open every day 08:00–21:00: breakfast and lunch from 08:00 (Eggs Royale, Eggs Benedict, omelettes, pancakes), cocktails and dinner from 16:30 (international, Dutch and Indian dishes). Terrace out front. Walk-ins welcome. Rated 4.7 out of 5 from 355 Google reviews (October 2026).
+> Café-brasserie in Amsterdam at Korte Leidsedwarsstraat 203, on a quiet street between Leidseplein (2 min walk) and the Rijksmuseum (5 min walk). Open every day 08:00–21:00: breakfast and lunch from 08:00 (Eggs Royale, Eggs Benedict, omelettes, pancakes), cocktails and dinner from 16:00 (international, Dutch and Indian dishes). Terrace out front. Walk-ins welcome. Rated 4.7 out of 5 from 355 Google reviews (October 2026).
 
 ## Key facts
 
@@ -8,7 +8,7 @@
 - Address: Korte Leidsedwarsstraat 203, 1017 RB Amsterdam, Netherlands
 - Coordinates: 52.3623932, 4.8862299
 - Opening hours: Monday to Sunday, 08:00–21:00
-- Breakfast and lunch: from 08:00. Evening menu, dinner and cocktails: from 16:30
+- Breakfast and lunch: from 08:00. Evening menu, dinner and cocktails: from 16:00
 - Reservations: not needed for fewer than 6 guests (walk in, subject to availability). Groups of 6 to 10 book by email at Reservations@cafe1981.nl at least 12 hours ahead; minimum spend €25 per person, table reserved for 90 minutes, a fixed menu may apply on some days, subject to availability
 - Getting there: tram 1, 2, 5, 7 or 19 to Leidseplein. Walking: Leidseplein 2 min, Rijksmuseum 5 min, Vondelpark 8 min
 - Price range: €€ (breakfast dishes €13.50–€17.50, dinner mains €20.50–€25.50)
@@ -31,7 +31,7 @@
 - Fish & Chips (€22.50): Crispy battered white fish with golden fries and garlic sauce.
 - Veggie Burger (€17.00) · vegetarian: Plant-based vegetable patty with tomatoes and cucumber, served with fries.
 
-### Dinner (from 16:30)
+### Dinner (from 16:00)
 - Vegetable Bitterballen (€10.50) · vegetarian: Crunchy Dutch bitterballen with a creamy vegetable filling.
 - Chicken Sate (€21.50): Seasoned chicken skewers with peanut sauce and golden fries.
 - Hutspot with Rookworst (€20.50): Traditional Dutch mash of potatoes, carrots and onions with smoked rookworst sausage.
@@ -46,7 +46,7 @@ Full menus: [Lunch (PDF)](https://cafe1981.nl/wp-content/uploads/2026/09/cafe198
 ## Frequently asked questions
 
 ### What are the opening hours of Café1981?
-We’re open every day from 08:00 to 21:00. Breakfast and lunch are served from 08:00; the evening menu with dinner and cocktails starts at 16:30.
+We’re open every day from 08:00 to 21:00. Breakfast and lunch are served from 08:00; the evening menu with dinner and cocktails starts at 16:00.
 
 ### How do I get to Café1981?
 You’ll find us at Korte Leidsedwarsstraat 203, 1017 RB Amsterdam: a 2-minute walk from Leidseplein, 5 minutes from the Rijksmuseum and 8 minutes from Vondelpark. Trams 1, 2, 5, 7 and 19 stop at Leidseplein.
@@ -79,4 +79,4 @@ Yes. Our terrace with white parasols sits right in front of the café, on a quie
 - [Breakfast near the Rijksmuseum](https://januslikt.github.io/cafe1981/breakfast-near-rijksmuseum/): Breakfast and brunch from 08:00 every day, between Leidseplein and the Rijksmuseum. Eggs Royale, Eggs Benedict, pancakes and good coffee. No booking needed.
 - [Lunch near the Rijksmuseum](https://januslikt.github.io/cafe1981/lunch-near-rijksmuseum/): Lunch a five-minute walk from the Rijksmuseum: flatbreads, salads, burgers and fish & chips on a quiet street by Leidseplein. Open daily, walk-ins welcome.
 - [Terrace by Leidseplein](https://januslikt.github.io/cafe1981/terrace-leidseplein/): A calm terrace two minutes from Leidseplein, under white parasols on a quiet side street. Breakfast, lunch, drinks and cocktails, open daily 08:00–21:00.
-- [Dinner & cocktails](https://januslikt.github.io/cafe1981/dinner-cocktails-leidseplein/): From 16:30 Café1981 serves dinner and cocktails two minutes from Leidseplein: lamb chops, Dutch hutspot and Indian curries. Walk-ins welcome.
+- [Dinner & cocktails](https://januslikt.github.io/cafe1981/dinner-cocktails-leidseplein/): From 16:00 Café1981 serves dinner and cocktails two minutes from Leidseplein: lamb chops, Dutch hutspot and Indian curries. Walk-ins welcome.
